@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messagener</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Akt:wght@100..900&family=Changa+One:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Sekuya&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <style>
+    body{
+        background-image: url("background.png");
+        background-size: cover;
+        background-position: center;
+        height: 100vh;
+        margin: 0;
+        overflow: hidden;
+        }
+        .container{
+            
+             display:flex;
+             align-items: center;
+             justify-content:space-evenly;
+             padding:20px;
+             box-sizing:border-box;
+             min-height:100vh;
+        }
+        .left{
+            width:50%;
+        }
+        .right{
+            width:50%;
+        }
+        .login{
+            width:340px;
+            background:rgba(255, 255, 255, 0.991);
+            padding:20px 40px;
+            margin:40px 80px;
+            border-radius:15px;
+            font-family:"DM Sans";
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        button{
+            width:100%;
+            border-radius:5px;
+            border:none;
+            margin:7px;
+            background:rgb(14, 140, 237);
+            color:white;
+            padding:15px;
+            font-size:17px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+        button:hover{
+            transform:translateY(-2px);
+        }
+        .right{
+            font-family:"DM Sans";
+            color:white;
+        }
+        
+        input{
+            border:none;
+            border-bottom: 2px solid rgb(33, 161, 241);
+            width:75%;
+            padding:14px 15px 14px 50px;
+            margin:10px;
+            
+        }
+        .right p{
+    max-width: 320px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+        }
+        a:hover{
+            color:rgb(183, 78, 197);
+        }
+      
+
+.material-symbols-outlined{
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24;
+  font-size:30px;
+  position:absolute;
+  
+  
+  transform:translate(-50%);
+  color:#8f8f8f;
+
+}
+.msg{
+    font-size: 100px;
+}
+.right h1{
+    margin-bottom: 7px;
+}
+.right p{
+    margin-top:0px;
+    max-width:580px;
+}
+.head{
+    color:rgb(173, 168, 168);
+    font-size: 50px;
+    margin:12px;
+}
+.pl{
+    color:grey;
+}
+a{
+    text-decoration: none;
+}
+input:focus{
+    outline:none;
+}
+.icon{
+    display:flex;
+    align-items:center;
+    padding:12px;
+}
+@media (max-width: 900px){
+
+    .container{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+        
+    }
+
+    .left,
+    .right{
+        width: 100%;
+    }
+    .msg{
+        margin-top:0px;
+        font-size:60px;
+    }
+    .login{
+        width:320px;
+    }
+    .left{
+        order:2;
+    }
+    .right{
+        order:1;
+    }
+    .right p{
+  
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+} 
+
+
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left">
+            <div class="login">
+                <h1 class="head">Login</h1>
+                <form>
+                    <div class="icon">
+                <span class="material-symbols-outlined">
+account_circle
+</span>
+                <input type="text" class="name" id=" name" placeholder="Username"><br><br>
+                </div>
+
+                <div class="icon">
+                    <span class="material-symbols-outlined">encrypted</span>
+
+                <input type="password" class="password" id="password" placeholder="Password "><br><br>
+                </div >
+                <button type="submit">Sign in</button>
+                <p class="pl">Forgot your <a href="#" onclick="resetpassword()">password? </a></p>
+                </form>
+            </div>
+        </div>
+        <div class="right">
+            <h1 class="msg">Messenger</h1>
+           <p class="para1">Messenger is a fast and secure chatting platform that helps people 
+            connect instantly with friends, family, and communities around the world.
+             Share messages, stay connected in real time, and
+              enjoy seamless communication anytime, anywhere. 
+              With a simple and modern interface, 
+              Messenger makes conversations easy, quick, and enjoyable.
+</p>
+        </div>
+    </div>
+</body>
+<script>
+function resetpassword(){
+    window.location.href="forgot.html";
+}
+</script>
+</html>

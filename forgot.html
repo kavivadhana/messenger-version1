@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messanger</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Akt:wght@100..900&family=Changa+One:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Sekuya&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+    <style>
+        body{
+            background-image:url("background.png");
+            background-size:cover;
+            background-position:center;
+            height:100vh;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+           overflow:hidden;
+
+
+        }
+        .container{
+            background-color:white;
+            width:340px;
+            padding:24px 25px 30px;
+            margin:30px;
+            position:center;
+            border-radius:15px;
+            font-family:"DM Sans";
+            box-shadow:0px 10px 30px rgba(0,0,0,0.15) ;
+           
+
+        }
+        .top{
+            display:flex;
+            flex-direction:column;
+        }
+        .reset{
+            margin-top:3px;
+            font-size:35px;
+            color:rgba(128, 128, 128, 0.984);
+        }
+        input{
+            padding:14px ;
+            width:75%;
+            border:none;
+            border-bottom: 2px solid rgb(51, 135, 224);
+            margin:7px;
+
+        }
+        button{
+            
+            background:rgb(14, 140, 237);
+            border:none;
+            color:white;
+            padding:15px;
+            width:95%;
+            font-size:17px;
+            border-radius:5px;
+            cursor:pointer;
+            transition:0.3s ease;
+        }
+        input:focus{
+            outline:none;
+        }
+        button:hover{
+            transform:translateY(-2%);
+        }
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24;
+  font-size:24px;
+  color:rgba(128, 128, 128, 0.858);
+
+}
+h1{
+    color:white;
+    font-size:100px;
+    margin:10px;
+    
+}
+p{
+    color:white;
+    letter-spacing: 1.8px;
+    margin:0px;
+    text-align: center;
+
+}
+.icon{
+    display:flex;
+    align-items:center;
+    padding:12px;
+}
+
+
+    </style>
+</head>
+<body>
+    <div class="top">
+    <h1>Messenger</h1>
+    <p class="tagline"> Connect. Chat. Stay Close.</p>
+    </div>
+<div class="left">
+    <div class="container">
+        
+        <h1 class="reset">Reset password</h1>
+        <div class="icon">
+        <span class="material-symbols-outlined">
+mail
+</span>
+    <input type="email" class="email" id="email" placeholder="email"><br><br>
+    </div>
+    <div class="icon">
+    <span class="material-symbols-outlined">
+encrypted
+</span>
+    <input type="password" class="pass1" id="pass1" placeholder="password"><br><br>
+    </div>
+    <div class="icon">
+    <span class="material-symbols-outlined">
+encrypted
+</span>
+    <input type="password" class="pass2" id="pass2" placeholder="confirm password"><br><br>
+    </div>
+    <button  onclick="reset()">Submit</button>
+   
+    </div>
+    </div>
+</body>
+<script>
+    function reset(){
+        let password=document.getElementById("pass1").value;
+        let confirmpassword=document.getElementById("pass2").value;
+        if(password === confirmpassword){
+            alert("Password changed successfully");
+            window.location.href="chat.html";
+        }
+        else{
+            alert("Passwords do not match");
+        }
+    }
+</script>
+</html>
